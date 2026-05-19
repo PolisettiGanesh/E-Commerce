@@ -1,0 +1,11 @@
+const express = require('express');
+import user
+
+const app = express();
+
+
+
+app.listen(5500,()=>{
+    console.log("server is successfully connected to 5500 port");
+})
+

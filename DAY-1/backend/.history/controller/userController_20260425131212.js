@@ -1,0 +1,4 @@
+export function getAllUsers(req,res){
+    const data = req.body;
+    console.log(object)
+}

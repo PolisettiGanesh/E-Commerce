@@ -1,0 +1,13 @@
+// const express = require('express');
+// const route = express.Router();
+
+const {Router} = require('express');
+const route = Router;
+route.get('/get-all-users',(req,res)=>{
+    res.send('all users data');
+})
+route.post('/signup',(req,res)=>{
+    res.send()
+})
+
+export default route;

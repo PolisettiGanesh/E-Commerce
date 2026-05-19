@@ -1,0 +1,65 @@
+/* ===== MENU LINKS ===== */
+.nav-menu li a {
+  color: white;
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+/* underline animation */
+.nav-menu li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #0dcaf0; /* Bootstrap info color */
+  transition: width 0.3s ease;
+}
+
+/* hover */
+.nav-menu li a:hover {
+  color: #0dcaf0;
+}
+
+.nav-menu li a:hover::after {
+  width: 100%;
+}
+
+
+/* ===== LOGO EFFECT ===== */
+.nav-logo img {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.nav-logo img:hover {
+  transform: scale(1.05);
+}
+
+
+/* ===== BUTTON EFFECT ===== */
+.nav-login-cart button {
+  transition: all 0.3s ease;
+}
+
+.nav-login-cart button:hover {
+  background-color: #0bbcd6;
+  transform: scale(1.05);
+  border: none;
+  color: rgb(37, 0, 202);
+}
+
+
+/* ===== CART ICON ===== */
+.nav-login-cart svg {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.nav-login-cart svg:hover {
+  transform: scale(1.2);
+}

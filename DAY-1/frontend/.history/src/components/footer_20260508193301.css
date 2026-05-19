@@ -1,0 +1,41 @@
+/* Footer */
+.footer-section {
+  background: #111;
+}
+
+/* Footer Links */
+.footer-links li {
+  margin-bottom: 12px;
+  color: #ccc;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover */
+.footer-links li:hover {
+  color: white;
+  transform: translateX(5px);
+}
+
+/* Social Icon */
+.social-icon {
+  width: 45px;
+  height: 45px;
+
+  border-radius: 50%;
+  background: #222;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover */
+.social-icon:hover {
+  background: white;
+  color: black;
+  transform: translateY(-5px);
+}

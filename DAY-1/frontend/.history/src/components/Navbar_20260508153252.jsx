@@ -1,0 +1,78 @@
+// const Navbar = ()=>{
+//     return(
+//       <nav>
+
+//         <h1>Navbar</h1>
+//       </nav>
+//     )
+// }
+
+// export default Navbar;
+import { Link } from "react-router-dom";
+import { FaCartShopping } from "react-icons/fa6";
+
+const Navbar = () => {
+  return (
+    <nav className="navbar navbar-expand-lg bg-white shadow-sm py-3 position-fixed">
+      <div className="container">
+
+        {/* Logo */}
+        <a className="navbar-brand fw-bold fs-2" href="#">
+          LUXEMARKET
+        </a>
+
+        {/* Mobile Toggle */}
+        <button
+          className="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navmenu"
+        >
+          <span className="navbar-toggler-icon"></span>
+        </button>
+
+        {/* Menu */}
+        <div className="collapse navbar-collapse" id="navmenu">
+
+          <ul className="navbar-nav mx-auto gap-4">
+            <li className="nav-item">
+              <Link className="nav-link" to="/">Home</Link>
+            </li>
+
+            <li className="nav-item">
+              <Link className="nav-link" to="/">Store</Link>
+            </li>
+
+            <li className="nav-item">
+              <Link className="nav-link" to="/">About</Link>
+            </li>
+
+            <li className="nav-item">
+              <Link className="nav-link" to="/">Contact</Link>
+            </li>
+          </ul>
+
+          {/* Right Side */}
+          <div className="d-flex align-items-center gap-4">
+
+            <div className="position-relative">
+              <FaCartShopping size={22} />
+              <span
+                className="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark"
+              >
+                1
+              </span>
+            </div>
+
+            <button className="btn btn-dark rounded-pill px-4">
+              Login
+            </button>
+
+          </div>
+        </div>
+      </div>
+    </nav>
+  );
+};
+
+export default Navbar;

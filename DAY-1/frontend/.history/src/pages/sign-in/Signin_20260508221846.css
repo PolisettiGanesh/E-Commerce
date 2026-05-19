@@ -1,0 +1,170 @@
+/* =========================
+   SIGNIN PAGE
+========================= */
+
+.signin-page {
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.65),
+      rgba(0,0,0,0.65)
+    ),
+    url("../assets/signin-bg.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+
+/* =========================
+   SIGNIN BOX
+========================= */
+
+.signin-box {
+  width: 100%;
+  max-width: 450px;
+
+  background: rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  border-radius: 25px;
+
+  padding: 40px;
+
+  color: white;
+
+  box-shadow:
+    0 20px 50px rgba(0,0,0,0.35);
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.signin-box h2 {
+  font-size: 1rem;
+  font-weight: 0;
+
+  margin-bottom: 30px;
+}
+
+
+/* =========================
+   INPUTS
+========================= */
+
+.signin-box .form-control {
+  height: 55px;
+
+  border-radius: 12px;
+
+  border: none;
+
+  background: rgba(255,255,255,0.12);
+
+  color: white;
+
+  padding-left: 15px;
+
+  transition: all 0.3s ease;
+}
+
+
+/* Placeholder */
+
+.signin-box .form-control::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+
+/* Focus */
+
+.signin-box .form-control:focus {
+  background: rgba(255,255,255,0.18);
+
+  color: white;
+
+  box-shadow: none;
+}
+
+
+/* =========================
+   PRIMARY BUTTON
+========================= */
+
+.signin-box .btn-primary {
+  height: 50px;
+
+  border-radius: 12px;
+
+  background: white;
+
+  border: none;
+
+  color: black;
+
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+
+/* Hover */
+
+.signin-box .btn-primary:hover {
+  background: #e6e6e6;
+
+  color: black;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================
+   OUTLINE BUTTONS
+========================= */
+
+.signin-box .btn-outline-primary {
+  height: 50px;
+
+  border-radius: 12px;
+
+  border-color: rgba(255,255,255,0.4);
+
+  color: white;
+
+  transition: all 0.3s ease;
+}
+
+
+/* Hover */
+
+.signin-box .btn-outline-primary:hover {
+  background: white;
+
+  color: black;
+
+  border-color: white;
+}
+
+
+/* =========================
+   ERROR TEXT
+========================= */
+
+.signin-box .text-danger {
+  font-size: 0.9rem;
+}
+

@@ -1,0 +1,25 @@
+/* Sale Banner */
+.sale-banner {
+  background: linear-gradient(
+    135deg,
+    #111,
+    #222
+  );
+
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+/* Sale Image */
+.sale-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 500px;
+  transition: transform 0.5s ease;
+}
+
+/* Hover Effect */
+.sale-banner:hover .sale-image {
+  transform: scale(1.05);
+}

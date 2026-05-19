@@ -1,0 +1,50 @@
+/* Full Page */
+.signin-page {
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.6),
+      rgba(0,0,0,0.6)
+    ),
+    url("../assets/signin-bg.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+/* Form Box */
+.signin-box {
+  width: 100%;
+  max-width: 420px;
+
+  background: rgba(255,255,255,0.12);
+
+  backdrop-filter: blur(10px);
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+  color: white;
+}
+
+/* Inputs */
+.signin-box .form-control {
+  height: 50px;
+  border-radius: 10px;
+}
+
+/* Buttons */
+.signin-box .btn {
+  height: 50px;
+  border-radius: 10px;
+}

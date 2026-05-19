@@ -1,0 +1,25 @@
+import Home from "../pages/home/Home.jsx";
+import Signin from "../pages/sign-in/Signin.jsx";
+import Signup from "../pages/sign-up/Signup.jsx";
+import ForgotPassword
+from "../pages/forgot-password/ForgotPassword";
+const routes = [
+
+  {
+    path: "/",
+    element: <Home />,
+  },
+
+  {
+    path: "/signin",
+    element: <Signin />,
+  },
+
+  {
+    path: "/signup",
+    element: <Signup />,
+  },
+
+];
+
+export default routes;

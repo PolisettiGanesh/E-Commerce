@@ -1,0 +1,24 @@
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import FeaturedProducts from "./components/FeaturedProducts";
+import Categories from './components/Categories';
+import SaleBanner from './components/SaleBanner';
+import Testimonials from './components/Testimonials';
+import Newsletter from './components/NewsLetter';
+import Footer from './components/Footer';
+const App = () => {
+  return (
+    <>
+      <Navbar />
+      <Hero/>
+      <FeaturedProducts />
+      <Categories/>
+      <SaleBanner/>
+      <Testimonials/>
+      <Newsletter />
+      <Footer/>
+    </>
+  );
+};
+
+export default App;
